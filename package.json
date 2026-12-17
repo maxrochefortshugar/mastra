@@ -17,7 +17,7 @@
     "path-to-regexp": "^8.3.0",
     "prettier": "^3.8.3",
     "prettier-plugin-tailwindcss": "^0.7.2",
-    "semver": "^7.7.4",
+    "semver": "^7.8.6",
     "tsc-files": "^1.1.4",
     "tsx": "catalog:",
     "turbo": "^2.9.12",
